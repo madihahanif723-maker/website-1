@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Broadway Musicals Online</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Gradient for the "WATCH NOW" button */
+        .btn-gradient {
+            background: linear-gradient(90deg, #D946EF 0%, #A855F7 100%);
+        }
+
+        /* Custom scrollbar hiding for the horizontal scroll */
+        .hide-scroll::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scroll {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white antialiased">
+
+    <!-- Navbar -->
+    <nav
+        class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-transparent bg-gradient-to-b from-black/80 to-transparent">
+        <div class="flex items-center gap-2">
+            <!-- Icon imitating the vertical bars in "SiteLogo" -->
+            <div class="flex gap-[2px]">
+                <div class="w-1 h-6 bg-gray-400 rounded-full"></div>
+                <div class="w-1 h-4 bg-gray-400 rounded-full self-end"></div>
+                <div class="w-1 h-5 bg-gray-400 rounded-full self-center"></div>
+            </div>
+            <span class="text-xl font-bold tracking-tight text-white">SiteLogo</span>
+        </div>
+        <div class="flex items-center gap-6">
+            <button
+                class="bg-white text-black font-semibold px-6 py-1.5 rounded-full text-sm hover:bg-gray-200 transition">
+                Log In
+            </button>
+            <button class="text-gray-300 hover:text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="w-8 h-8">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Hero Content -->
+    <main class="relative w-full min-h-screen flex flex-col items-center justify-center overflow-hidden">
+
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <!-- Placeholder for background image - will be replaced by generated asset -->
+            <img src="img/image 122.png" alt=""
+                class="w-full h-full object-cover opacity-60">
+            <!-- Vertical Gradient Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/60"></div>
+        </div>
+
+        <!-- Content Container -->
+        <div class="relative z-10 w-full max-w-5xl px-4 flex flex-col items-center text-center mt-20">
+
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 drop-shadow-lg">
+                Watch Broadway Musicals Online
+            </h1>
+
+            <p class="text-gray-300 text-sm md:text-base mb-10 max-w-xl drop-shadow-md">
+                Stream Tony Award-winning Broadway shows and musicals anytime, anywhere!
+            </p>
+
+            <!-- Search Bar Area -->
+            <div class="relative w-full max-w-4xl flex items-center">
+                <input type="text" placeholder="Search the musicals"
+                    class="w-full h-14 pl-6 pr-40 rounded-full bg-white text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 shadow-lg">
+                <button
+                    class="absolute right-1 top-1 bottom-1 btn-gradient text-white font-bold px-8 rounded-full hover:opacity-90 transition shadow-md">
+                    WATCH NOW
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Carousel / Grid Section -->
+        <div class="relative z-10 w-full mt-16 px-4 md:px-12">
+            <div class="flex gap-6 overflow-x-auto hide-scroll pb-10 snap-x snap-mandatory">
+
+                <!-- Card 1: Phantom -->
+                <div
+                    class="relative min-w-[280px] md:min-w-[320px] h-[200px] md:h-[220px] rounded-xl overflow-hidden shadow-2xl group cursor-pointer border border-gray-800 shrink-0 snap-center">
+                    <img src="img/Rectangle 90.png" alt="Phantom of the Opera"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full border-2 border-white flex items-center justify-center pl-1 group-hover:scale-110 transition-transform">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black via-black/80 to-transparent">
+                        <p class="text-white text-sm font-semibold truncate">The Phantom of the Opera at the Royal
+                            Albert Hall (2011)</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: SpongeBob -->
+                <div
+                    class="relative min-w-[280px] md:min-w-[320px] h-[200px] md:h-[220px] rounded-xl overflow-hidden shadow-2xl group cursor-pointer border border-gray-800 shrink-0 snap-center">
+                    <img src="img/Rectangle 91.png" alt="SpongeBob Musical"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full border-2 border-white flex items-center justify-center pl-1 group-hover:scale-110 transition-transform">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black via-black/80 to-transparent">
+                        <p class="text-white text-sm font-semibold truncate">The SpongeBob Musical (2019)</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Les Miserables -->
+                <div
+                    class="relative min-w-[280px] md:min-w-[320px] h-[200px] md:h-[220px] rounded-xl overflow-hidden shadow-2xl group cursor-pointer border border-gray-800 shrink-0 snap-center">
+                    <img src="img/Rectangle 92.png" alt="Les Miserables"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full border-2 border-white flex items-center justify-center pl-1 group-hover:scale-110 transition-transform">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black via-black/80 to-transparent">
+                        <p class="text-white text-sm font-semibold truncate">Les Miserables (2019)</p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Hamilton -->
+                <div
+                    class="relative min-w-[280px] md:min-w-[320px] h-[200px] md:h-[220px] rounded-xl overflow-hidden shadow-2xl group cursor-pointer border border-gray-800 shrink-0 snap-center">
+                    <img src="img/Rectangle 93.png" alt="Hamilton"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full border-2 border-white flex items-center justify-center pl-1 group-hover:scale-110 transition-transform">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black via-black/80 to-transparent">
+                        <p class="text-white text-sm font-semibold truncate">Hamilton (2020)</p>
+                    </div>
+                </div>
+
+                <!-- Card 5: Newsies -->
+                <div
+                    class="relative min-w-[280px] md:min-w-[320px] h-[200px] md:h-[220px] rounded-xl overflow-hidden shadow-2xl group cursor-pointer border border-gray-800 shrink-0 snap-center">
+                    <img src="img/Rectangle 94.png" alt="Newsies"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full border-2 border-white flex items-center justify-center pl-1 group-hover:scale-110 transition-transform">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black via-black/80 to-transparent">
+                        <p class="text-white text-sm font-semibold truncate">Newsies: The Broadway Musical (2017)</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+</body>
+
+</html>
